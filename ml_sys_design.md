@@ -98,7 +98,7 @@ Prevalence
 
 User feedback:
   * Explicit feedback (strong signal but few): User likes, valid dislike/escalation/complaint (hard negative), Customer Satisfaction Score (CSat), Mean Opinion Score (MOS), Net Promoter Score (NPS)
-  * Implicit feedback (noisy signal but abundant): Click-through rate (CTR, clickbait risk), conversion rate (# conversions / # impressions), Repeated Purchase Rate (RPR), query reformulation rate, watch/dwell time, completed watch, share clicks
+  * Implicit feedback (noisy signal but abundant): Click-through rate (CTR, clickbait risk), conversion rate (# conversions / # impressions or # conversions / # reached entities), Repeated Purchase Rate (RPR), query reformulation rate, watch/dwell time, completed watch, share clicks
 
 Operational performance:
 
