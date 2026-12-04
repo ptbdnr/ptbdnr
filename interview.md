@@ -63,9 +63,9 @@ Trivia: avoid because AI-cheat is easy, it test jargon, if a must then ask same 
 
 ## Interview Notes
 
-CONTEXT
-TASK
-CHALLENGE
-ACTION
-RESULT
-LEARNING
+1. CONTEXT
+2. TASK
+3. CHALLENGE
+4. ACTION
+5. RESULT
+6. LEARNING
