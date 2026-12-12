@@ -63,10 +63,10 @@ Business objective:
 * 🔑 : incident/breach count, data subject access request (DSAR) response time, mean time to detect/respond MTTD/MTTR
 
 
-Constraints (incl. SLAs):
+Constraints (incl. SLAs/SLOs):
 
 * ⚖️ : regulatory, data sovereignty, GDPR
-* ⏱️ : response time, latency budget (time to first meaningful byte, batch/real-time/stream), roundtrip EU-US: 75-150ms, within same datacentre 0.5ms
+* ⏱️ : response time, latency budget (time to first useful byte/token, TTFT, batch/real-time/stream, inter-token latency), roundtrip EU-US: 75-150ms, within same datacentre 0.5ms
 * ☁️ : data protection ([ACL](#acl)), provenance, availability (99.9% down ~9hr/yr, 99.999% down 5min/yr)
 * 🔍 : explainability, interpretability, maintainability (Kleppmann’s 3: operability, evolvability, simplicity)
 * 🖥️ : deployment on hardware (edge device, server): battery power budget
@@ -218,6 +218,8 @@ Data store: [CAP Theorem](#cap-theorem)
 * Graph: Neo4J
 
 ### Responsible ML (5%)
+
+What can it damage?
 
 * Failure modes, misuse
 * HITL
@@ -396,6 +398,7 @@ Realistic system: add complexity only if justified
     * image: resize, crop, rotate, color shift, color mode (RGB/CMYK)
     * audio: resampling, log-mel spectrograms or MFCC, SpecAugment, noise mixing.
 
+metric: goodput (useful byte/time)
 
 ### Model Selection: (task → models → pitfalls) (5%)
 
