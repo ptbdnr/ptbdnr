@@ -43,13 +43,13 @@ Financial compensation:
 * pension: employer pension contribution, employee pension matching
 
 Employee Benefits (own/partner):
-* private medical insurance, virtual GP, 
-* dental insurance: 20 GBP/mo
+* private medical insurance, virtual GP [45%]
+* income protection: 75% of base [30%]
+* life assurance: 4x salary [20%]
+* dental insurance: 20 GBP/mo [10%]
 * vision insurance: 
 * personal accident insurance
-* life assurance: 4x salary
 * critical illness insurance: 50K GBP/mo
-* income protection: 75% of base
 * travel insurance: personal, business
 * gadget insurance
 * physiotherapy
