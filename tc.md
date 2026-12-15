@@ -47,14 +47,20 @@ Employee Benefits (own/partner):
 * dental insurance: 20 GBP/mo
 * vision insurance: 
 * personal accident insurance
-* life insurance: 4x salary
+* life assurance: 4x salary
 * critical illness insurance: 50K GBP/mo
 * income protection: 75% of base
 * travel insurance: personal, business
 * gadget insurance
 * physiotherapy
 * Employee Assistance Program (EAP)
-* vehicle financing: EV, cycle to work schema
+* vehicle financing: EV scheme, cycle to work schema
+* health cash plan
+* health assessment
+* eyecare vouchers
+* holiday buy & sell
+* season ticket loan
+* perks at work
 
 Personal Time Off:
 * Earned or can be taken in advance
